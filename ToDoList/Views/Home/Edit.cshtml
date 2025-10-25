@@ -1,0 +1,32 @@
+﻿ 
+@{
+    ViewData["Title"] = "Edit";
+}
+@model Lists
+<div>
+<h1>Edit</h1>
+</div>
+<form method="post">
+<table>
+    <tr>
+        <td><label for="Title">Title</label></td>
+        <td><input type="text" "Title" name="Title" value="@Model.Title"/></td>
+    </tr>
+    <tr>
+        <td><label for="Description">Description</label></td>
+        <td><input type="text" "Description"  name="Description" value="@Model.Description" /></td>
+    </tr>
+    <tr>
+        <td>
+            <label for="Deadline">Deadline</label>
+        </td>
+		<td>
+        <input type="datetime-local" "Deadline" name="Deadline" value="@Model.Deadline"/>
+        </td>
+		
+	</tr>
+</table>
+
+    <button type="submit" class="btn btn-primary" >Done</button>
+</form>
+

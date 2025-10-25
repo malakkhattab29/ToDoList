@@ -1,0 +1,42 @@
+﻿ 
+@{
+    ViewData["Title"] = "Create";
+}
+<div>
+<h1>Create</h1>
+</div>
+<form method="post">
+<table>
+    <tr>
+        <td><label for="Title">Title</label></td>
+        <td><input type="text" "Title" name="Title" /></td>
+    </tr>
+    <tr>
+        <td><label for="Description">Description</label></td>
+        <td><input type="text" "Description"  name="Description"></td>
+    </tr>
+    <tr>
+        <td>
+            <label for="Deadline">Deadline</label>
+        </td>
+		<td>
+        <input type="datetime-local" "Deadline" name="Deadline" />
+        </td>
+		
+	</tr>
+</table>
+
+      <button type="submit" class="btn btn-primary" onclick="createItem()">Add</button>
+</form>
+ <script>
+        function createItem() {
+            // Assume the item creation logic happens here.
+            // For example, submitting a form or calling an API.
+
+            // Set a flag in sessionStorage to indicate success.
+            sessionStorage.setItem('itemCreated', 'true');
+
+            // Redirect to the index page.
+            window.location.href = 'index.html'; 
+        }
+    </script>
